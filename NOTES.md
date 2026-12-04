@@ -1,22 +1,18 @@
-QPR Timegrapher 1.2.15
+QPR Timegrapher 1.2.16
 
-An Existing 1.2.14 (Or Earlier 1.2) Install Updates In Place, In The Same Folder, With Your Settings, Programs, Favorites And History Kept.
+An Existing 1.2.15 (Or Earlier 1.2) Install Updates In Place, In The Same Folder, With Your Settings, Programs, Favorites And History Kept.
 
 What Is New
 
-- History: A Tick Box On Every Row, Select All And Delete Selected With One Confirmation. Delete Still Removes A Single Test.
-- History: Print List And Save List PDF Print The List As Shown (With The Search Applied): Date, Job No., Client, Brand, Program And Mode, Over Several Pages For A Long List.
-- History: The List Scrolls Inside The Window With The Headings Kept On Top, So Every Test Can Be Reached At Any Window Size, Including 1024 x 600.
-- A Test Opened From History Shows Its Own Saved Program, Positions And Beat Rate In A Saved Test From History Panel. Your Own Program Stays Loaded For The Next Test; Back To My Program Clears The Saved Test. No Name / Beat Rate Hint Is Shown For A Saved Test.
-- Toolbar In Five Groups With Dividers: Start, Stop | Auto Test, Regulate | Programs, Select Program | History, Report, Print, Save PDF | Settings (Now A Gear), Appearance. The Menus Follow The Same Order.
-- The Readings Row (Lift Angle, Rate, Beat Error, Amplitude, Beat Rate) Shows Only On Auto Test And Regulate.
-- The Status Bar Shows Settling Or Measuring And The Real Time During An Auto Test (It Used To Show Stopped And 00:00).
-- Industrial Form: State / District, Zip / Postal Code And Country After City, In Test Details, Edit Details, History And On The Report.
-- Print Preview: Fit Page (The Usual View), Zoom In, Zoom Out, First, Previous, Next, Last, Page X Of Y And Two Pages. Long Printouts Are Split Over Pages.
-- The Report Has A Full-Width Rate Graph And A Full-Width Amplitude Graph Across All Positions, Above The Position Traces.
-- All Header Text On The Report Uses One Font.
-- Isochronism Test (Industrial Form): Mark An Auto Test As 0 h - Fully Wound, Then Retest At 24 Hours From History. Results Per Position (Rate And Amplitude At 0 h And 24 h, Delta Rate, Amp Drop), A Summary, Graphs, And A Printable Isochronism Test Report.
-- The Instruction Manual Is Updated For Version 1.2.15, With A Photo Of My Workbench And New Sections.
+- Industrial Form: Two Switches At The Top Of Test Details: Customer Repair (Customer, Job Number) Or Vendor Order (Vendor, Order Number), And Complete Watch (Manufacturer (Brand), Model, Caliber, Serial Number, Case Material, Piece) Or Movement Only (Manufacturer, Caliber, Movement Serial, Jewels, Piece).
+- The Chosen Labels Are Used Everywhere: The Report, History (Headings, Tags And Search), Edit Details, Print List, The Isochronism Report And The Isochronism Pairing. The Form Remembers The Last Choice. Older Tests Show As Customer Repair / Complete Watch.
+- Industrial Form: Start (Auto Test And Regulate) Opens The Test Details Form First. OK Starts The Test; Cancel Does Not. The Job Number Or Order Number Is Not Required.
+- Every Toolbar Button And Menu Item Works Whenever No Test Is Running, Also On The Auto Test Ready Screen, While Regulate Is Open And After Stop In Regulate.
+- During A Test Everything Except Start Stays Usable. Anything That Would Close Or Change The Running Test First Asks: This Will Stop The Current Test. Continue? (Yes / No).
+- No Signal Detected: With No Tick Or Tock For 3 Seconds, Regulate Stops Measuring And An Auto Test Pauses (Nothing Is Recorded), With A Warning In The Middle Of The Window.
+- Beat Does Not Match The Program: When Ticks Are Heard But No Rate, Beat Error Or Amplitude Is Found For About 5 Seconds, The Auto Test Pauses And Names The Program's Beat Rate.
+- Live Graph: On Auto Test And Regulate The Live Graph Is Now Two Stacked Graphs In The Same Area: Rate (s/d) And Beat Error (ms) On Top, Amplitude (°) Below On Its Own Axis, With The Same Time Axis. The Printed Report Keeps Its Own Amplitude Graph.
+- The Instruction Manual Is Updated For Version 1.2.16, With New Sections For The Two Switches, The Form On Start And The Warnings.
 
-Installer: QPRTimegrapher-Setup-1.2.15.exe
-SHA-256: 16a093f170cd766b411c113c709a7d65be6455bf8cf70f0d98902582394b7f69
+Installer: QPRTimegrapher-Setup-1.2.16.exe
+SHA-256: f574674de30e2996c5c51520c8c5e0bb52901cf11a7de4e63d9aa163272df7d5
