@@ -1,16 +1,22 @@
-QPR Timegrapher 1.2.14
+QPR Timegrapher 1.2.15
 
-An Existing 1.2.13 (Or Earlier 1.2) Install Updates In Place, In The Same Folder, With Your Settings, Programs, Favorites And History Kept. During The Update The Window Stays Visible With An “Updating QPR Timegrapher” Message And A Progress Bar; The Installer Shows Its Own Progress Page. The Program File Keeps Its Old Name Inside The Install Folder, So A Taskbar Pin You Made Before Keeps Working. Desktop And Start Menu Shortcuts Use The New, Clearer QPR Icon. If A Pin Ever Shows The Old Name Or Stops Working, Remove It And Pin QPR Timegrapher Again From The Start Menu.
+An Existing 1.2.14 (Or Earlier 1.2) Install Updates In Place, In The Same Folder, With Your Settings, Programs, Favorites And History Kept.
 
 What Is New
 
-- Redo: One Click Redoes The Last Finished Position. If The Next Position Is Already Waiting For The Turn, Settling Or Measuring, Redo Cancels It And Goes Back In That Same Click. The Test Then Continues In The Usual Order. After The Last Position, Redo Measures The Last Position Again.
-- The Signal Meter In The Auto Test Quick Controls Column Now Follows The Microphone In Real Time, In Both The Light And The Dark Appearance. The Bar Moves With The Sound And Reads Good, Too Quiet Or Too Loud; With No Sound Coming In It Shows A Dash And The Bar Is Empty.
-- Auto Test Starts The Next Position On Its Own More Reliably On Slow Watches (14400, 18000, 19800 And 21600) And On Quiet Ticks, Including When Beat Rate Is Auto. When A Program Name Starts With A Beat Rate Number, The Program Editor Suggests That Beat Rate And Warns You If The Name And The Beat Rate Do Not Match; Auto Test Shows The Same Warning.
-- Fourteen Default Programs Are Added Once, On A New Install Or An Update: A Standard 3 Position Program And A Premium 6 Position Program For Each Of 14400, 18000, 19800, 21600, 25200, 28800 And 36000 (For Example 18000 Standard 3 Pos). Each One Has Its Beat Rate Set, 30 Seconds Of Measuring, 5 Seconds Of Settle Time, Lift Angle 52 And Input Gain Left Unchanged. Programs You Already Have, And Your Favorites, Are Kept. A Name Or Beat Rate And Position Combination That Already Exists Is Not Added A Second Time. These Are Ordinary Programs: You Can Edit Or Delete Them, And A Deleted One Does Not Come Back.
-- Opening A Test From History Always Goes To That Record’s Results, Never To The Report Form. An Auto Test Record Opens On The Auto Test Screen; A Regulate Record Opens A Regulate Result Window With Its Rate, Beat Error, Amplitude, Beat Rate And Lift Angle. The Details Form Appears Only When You Tap Edit Details Or Print. The Report Page Has A View Results Button That Takes You Back To Those Results.
-- The Crown On The Position Picture Has A Contrasting Fill And Outline In Both The Light And The Dark Appearance, In All Six Positions, So It Is Easy To See.
-- The Instruction Manual Is Updated For Version 1.2.14.
+- History: A Tick Box On Every Row, Select All And Delete Selected With One Confirmation. Delete Still Removes A Single Test.
+- History: Print List And Save List PDF Print The List As Shown (With The Search Applied): Date, Job No., Client, Brand, Program And Mode, Over Several Pages For A Long List.
+- History: The List Scrolls Inside The Window With The Headings Kept On Top, So Every Test Can Be Reached At Any Window Size, Including 1024 x 600.
+- A Test Opened From History Shows Its Own Saved Program, Positions And Beat Rate In A Saved Test From History Panel. Your Own Program Stays Loaded For The Next Test; Back To My Program Clears The Saved Test. No Name / Beat Rate Hint Is Shown For A Saved Test.
+- Toolbar In Five Groups With Dividers: Start, Stop | Auto Test, Regulate | Programs, Select Program | History, Report, Print, Save PDF | Settings (Now A Gear), Appearance. The Menus Follow The Same Order.
+- The Readings Row (Lift Angle, Rate, Beat Error, Amplitude, Beat Rate) Shows Only On Auto Test And Regulate.
+- The Status Bar Shows Settling Or Measuring And The Real Time During An Auto Test (It Used To Show Stopped And 00:00).
+- Industrial Form: State / District, Zip / Postal Code And Country After City, In Test Details, Edit Details, History And On The Report.
+- Print Preview: Fit Page (The Usual View), Zoom In, Zoom Out, First, Previous, Next, Last, Page X Of Y And Two Pages. Long Printouts Are Split Over Pages.
+- The Report Has A Full-Width Rate Graph And A Full-Width Amplitude Graph Across All Positions, Above The Position Traces.
+- All Header Text On The Report Uses One Font.
+- Isochronism Test (Industrial Form): Mark An Auto Test As 0 h - Fully Wound, Then Retest At 24 Hours From History. Results Per Position (Rate And Amplitude At 0 h And 24 h, Delta Rate, Amp Drop), A Summary, Graphs, And A Printable Isochronism Test Report.
+- The Instruction Manual Is Updated For Version 1.2.15, With A Photo Of My Workbench And New Sections.
 
-Installer: QPRTimegrapher-Setup-1.2.14.exe
-SHA-256: ec2d0abaddd46fae96d0ac4bdabac01e67d4c1850c19e7bac50fecab830c4733
+Installer: QPRTimegrapher-Setup-1.2.15.exe
+SHA-256: 16a093f170cd766b411c113c709a7d65be6455bf8cf70f0d98902582394b7f69
