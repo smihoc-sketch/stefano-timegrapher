@@ -1,1 +1,1 @@
-670f32f0a523048ebe4f50c5c967b6b553a20888e1fb8ef4bf8b5b3e766aaea4  QPRTimegrapher-Setup-1.2.13.exe
+ec2d0abaddd46fae96d0ac4bdabac01e67d4c1850c19e7bac50fecab830c4733  QPRTimegrapher-Setup-1.2.14.exe

@@ -1,17 +1,16 @@
-QPR Timegrapher 1.2.13
+QPR Timegrapher 1.2.14
 
-An Existing 1.2.12 (Or Earlier 1.2) Install Updates In Place, In The Same Folder, With Your Settings, Programs, Favorites And History Kept. During The Update The Window Stays Visible With An “Updating QPR Timegrapher” Message And A Progress Bar; The Installer Shows Its Own Progress Page. The Program File Keeps Its Old Name Inside The Install Folder, So A Taskbar Pin You Made Before Keeps Working. Desktop And Start Menu Shortcuts Use The New, Clearer QPR Icon. If A Pin Ever Shows The Old Name Or Stops Working, Remove It And Pin QPR Timegrapher Again From The Start Menu.
+An Existing 1.2.13 (Or Earlier 1.2) Install Updates In Place, In The Same Folder, With Your Settings, Programs, Favorites And History Kept. During The Update The Window Stays Visible With An “Updating QPR Timegrapher” Message And A Progress Bar; The Installer Shows Its Own Progress Page. The Program File Keeps Its Old Name Inside The Install Folder, So A Taskbar Pin You Made Before Keeps Working. Desktop And Start Menu Shortcuts Use The New, Clearer QPR Icon. If A Pin Ever Shows The Old Name Or Stops Working, Remove It And Pin QPR Timegrapher Again From The Start Menu.
 
 What Is New
 
-- The Program Opens On Auto Test Every Time You Start It, Including The First Run And After An Update.
-- Regulate Opens As A Large Pop-Up Over The Main Area Of The Window (Below The Toolbar And Above The Status Bar). Close, The ✕ Or Esc Returns You To Auto Test, Ready For The Final Test. The Toolbar’s Auto Test Button Does The Same. While Regulate Is Open It Uses The Same Microphone, And The Rest Of The Toolbar Is Disabled.
-- Auto Test Layout: The Left Column Runs Full Height With A “Quick Controls” Label, Four Favorites, The Loaded Line, The Signal Meter, And Measuring Time And Settle Time Pinned At The Bottom. Those Times Are Quick Per-Test Adjustments And Do Not Change The Saved Program. The Live Graph Sits On The Right Under The Results Table. The Top Readout Row Lines Up With The Columns. The Position Title Sits Beside The Dial Picture. Start Test Is Smaller, With A Stop Button Directly To Its Right; Redo Stays As It Is.
-- After You Move The Watch, Auto Test Starts The Next Position On Its Own More Reliably, Including When The New Position Sounds Quieter Or Louder Than The Last One.
-- Customer And Watch Details Now Include A Tested By Field. The Last Name You Entered Is Remembered As The Default, And It Prints On The Report.
-- History: The Live Readout Row Is Hidden So The List Uses The Full Height. The Last Column Is Named Mode (Auto Test Or Regulate). Open And Reprint Always Load The Selected Test (Its Details, Results And Graphs), Never A Blank Form Or An Earlier Test. A Test Opened From History Has An Edit Details Button; Save Writes Back To That Same Record, And Print, Save PDF And Reprint Use The Updated Details. Reprint Also Offers Back To History.
-- The QPR Logo Is Clearer At Every Size: Desktop Shortcut, Taskbar, Window Title And In The Program. Help → About And Page 1 Of The Instruction Manual Now Explain That QPR Stands For Quality, Precision, Reliability, And Is Made By A Watchmaker, For Watchmakers.
-- The Instruction Manual Is Updated For Version 1.2.13.
+- Redo: One Click Redoes The Last Finished Position. If The Next Position Is Already Waiting For The Turn, Settling Or Measuring, Redo Cancels It And Goes Back In That Same Click. The Test Then Continues In The Usual Order. After The Last Position, Redo Measures The Last Position Again.
+- The Signal Meter In The Auto Test Quick Controls Column Now Follows The Microphone In Real Time, In Both The Light And The Dark Appearance. The Bar Moves With The Sound And Reads Good, Too Quiet Or Too Loud; With No Sound Coming In It Shows A Dash And The Bar Is Empty.
+- Auto Test Starts The Next Position On Its Own More Reliably On Slow Watches (14400, 18000, 19800 And 21600) And On Quiet Ticks, Including When Beat Rate Is Auto. When A Program Name Starts With A Beat Rate Number, The Program Editor Suggests That Beat Rate And Warns You If The Name And The Beat Rate Do Not Match; Auto Test Shows The Same Warning.
+- Fourteen Default Programs Are Added Once, On A New Install Or An Update: A Standard 3 Position Program And A Premium 6 Position Program For Each Of 14400, 18000, 19800, 21600, 25200, 28800 And 36000 (For Example 18000 Standard 3 Pos). Each One Has Its Beat Rate Set, 30 Seconds Of Measuring, 5 Seconds Of Settle Time, Lift Angle 52 And Input Gain Left Unchanged. Programs You Already Have, And Your Favorites, Are Kept. A Name Or Beat Rate And Position Combination That Already Exists Is Not Added A Second Time. These Are Ordinary Programs: You Can Edit Or Delete Them, And A Deleted One Does Not Come Back.
+- Opening A Test From History Always Goes To That Record’s Results, Never To The Report Form. An Auto Test Record Opens On The Auto Test Screen; A Regulate Record Opens A Regulate Result Window With Its Rate, Beat Error, Amplitude, Beat Rate And Lift Angle. The Details Form Appears Only When You Tap Edit Details Or Print. The Report Page Has A View Results Button That Takes You Back To Those Results.
+- The Crown On The Position Picture Has A Contrasting Fill And Outline In Both The Light And The Dark Appearance, In All Six Positions, So It Is Easy To See.
+- The Instruction Manual Is Updated For Version 1.2.14.
 
-Installer: QPRTimegrapher-Setup-1.2.13.exe
-SHA-256: 670f32f0a523048ebe4f50c5c967b6b553a20888e1fb8ef4bf8b5b3e766aaea4
+Installer: QPRTimegrapher-Setup-1.2.14.exe
+SHA-256: ec2d0abaddd46fae96d0ac4bdabac01e67d4c1850c19e7bac50fecab830c4733
