@@ -1,1 +1,1 @@
-2e20896c627926b96b5b5936c0f49b59e67098514ea778526e5c3add74c3eeb9  QRPTimegrapher-Setup-1.2.18.exe
+eb0cb871357b5ce001d2c8a61b9ef1de25c473778f70fe15ea5e92b3c1dbfa7b  QRPTimegrapher-Setup-1.2.19.exe
